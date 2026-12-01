@@ -36,3 +36,12 @@ Probably not, but it's possible. If you can't seem to access any `.dev` sites, c
 ## License
 
 [MIT](LICENSE.md)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [sveltejs/svelte](https://github.com/sveltejs/svelte), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/sveltejs/svelte
